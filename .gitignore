@@ -1,0 +1,12 @@
+## Swift Package Manager / Xcode
+.build/
+.swiftpm/
+xcuserdata/
+DerivedData/
+*.xcodeproj
+
+## macOS
+.DS_Store
+
+## Reference clone of rusty-kaspa (fetch separately; never committed)
+/rusty-kaspa/
